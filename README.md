@@ -18,8 +18,6 @@
 
 - 📄 Know about my experiences [https://brysoncoons.com](https://brysoncoons.com)
 
-- ⚡ Fun fact **I've thrown myself across a room opening a computer's power supply.**
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://twitter.com/brysonc00ns" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="brysonc00ns" height="30" width="40" /></a>
