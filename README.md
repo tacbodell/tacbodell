@@ -4,7 +4,7 @@
 
 <h3 align="center">A passionate full-stack developer from Chesapeake, VA</h3>
 
-- 🔭 I’m currently working on [DeckShare](https://github.com/tacbodell/DeckShare)
+- 🔭 I’m currently working on [Profile Digitizer](https://github.com/tacbodell/profile-digitizer)
 
 - 🌱 I’m currently learning **Typescript, MongoDB, React**
 
